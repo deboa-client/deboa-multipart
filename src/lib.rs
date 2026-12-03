@@ -23,8 +23,8 @@ use std::sync::Arc;
 #[cfg(test)]
 mod tests;
 
-pub(self) const MULTIPART_FORM_TYPE: &str = "multipart/form-data";
-pub(self) const CRLF: &[u8] = b"\r\n";
+const MULTIPART_FORM_TYPE: &str = "multipart/form-data";
+const CRLF: &[u8] = b"\r\n";
 
 /// Type to hold a stream of binary content
 pub struct MimeStream {
