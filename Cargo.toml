@@ -21,7 +21,7 @@ single-threaded = []
 async-lock = "3.5"
 async-stream = "0.3"
 bytes = { version = "1.11" }
-deboa = { version = "0.1.5" }
+deboa = { version = "0.1.7" }
 futures = { version = "0.3.31", default-features = false }
 http-body = "1"
 rand = { version = "0.10", default-features = false, features = [
@@ -35,7 +35,7 @@ macro_rules_attribute = { version = "0.2.2", default-features = false }
 smol = { version = "2.0.2", default-features = false }
 smol-macros = { version = "0.1.1", default-features = false }
 tempfile = "3.27.0"
-tokio = { version = "1.54", features = [
+tokio = { version = "1.54.1", features = [
     "fs",
     "macros",
     "rt-multi-thread",
