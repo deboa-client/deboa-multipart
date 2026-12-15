@@ -21,7 +21,7 @@ single-threaded = []
 async-lock = "3.5"
 async-stream = "0.3"
 bytes = { version = "1.11" }
-deboa = { version = "0.1.8" }
+deboa = { version = "0.1.9" }
 futures = { version = "0.3.31", default-features = false }
 http-body = "1"
 rand = { version = "0.10.5", default-features = false, features = [
